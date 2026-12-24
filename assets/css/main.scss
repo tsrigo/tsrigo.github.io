@@ -117,3 +117,13 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.page__content .closing-note {
+    blockquote {
+        margin: 0 0 0.5em;
+    }
+
+    p {
+        margin: 0;
+    }
+}

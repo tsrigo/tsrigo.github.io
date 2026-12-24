@@ -6,10 +6,10 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Weikai Huang (黄炜锴)"
-description              : "Weikai Huang (黄炜锴) — M.S. student at Shanghai Jiao Tong University (SJTU). Research interests: Agentic Systems & LLM Reasoning, tool-augmented LLMs."
+title                    : "Weikai Huang"
+description              : "Weikai Huang (黄炜锴) — M.S. student at Shanghai Jiao Tong University (SJTU) and research intern at ByteDance Dreamina Seedance. Research interests: Agentic Systems & LLM Reasoning."
 # Appended to <title> for search results. Keep it short — Google truncates ~60 chars.
-tagline                  : "SJTU | Agentic Systems & LLM Reasoning"
+tagline                  : "M.S. Student @ SJTU"
 # Canonical origin. Set explicitly so canonical/og:url survive builds outside
 # GitHub Pages (site.github.url is only injected by the GitHub Pages builder).
 url                      : "https://tsrigo.github.io"
