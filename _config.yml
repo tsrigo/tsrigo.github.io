@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Weikai Huang"
-description              : "Weikai Huang (黄炜锴) — M.S. student at Shanghai Jiao Tong University (SJTU) and research intern at ByteDance Dreamina Seedance. Research interests: Agentic Systems & LLM Reasoning."
+description              : "Agentic Systems & LLM Reasoning."
 # Appended to <title> for search results. Keep it short — Google truncates ~60 chars.
 tagline                  : "M.S. Student @ SJTU"
 # Canonical origin. Set explicitly so canonical/og:url survive builds outside

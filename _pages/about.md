@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Weikai Huang (黄炜锴) — M.S. student at Shanghai Jiao Tong University (SJTU) and research intern at ByteDance Dreamina Seedance. Research interests: Agentic Systems & LLM Reasoning."
 author_profile: true
 redirect_from:
   - /about/

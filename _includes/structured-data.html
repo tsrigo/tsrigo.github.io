@@ -20,7 +20,7 @@
   "image": {{ site.author.avatar | prepend: "/" | prepend: sd_url | jsonify }},
   "email": {{ site.author.email | prepend: "mailto:" | jsonify }},
   "jobTitle": "Master's Student",
-  "description": {{ site.description | jsonify }},
+  "description": {{ page.excerpt | default: site.description | jsonify }},
   "affiliation": {
     "@type": "CollegeOrUniversity",
     "name": "Shanghai Jiao Tong University",
