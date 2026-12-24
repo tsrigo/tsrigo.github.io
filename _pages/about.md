@@ -106,8 +106,8 @@ Technical Report.
 
 <div class="closing-note" markdown="1">
 
-> “路漫漫其修远兮，吾将上下而求索。”
+> “The road ahead is long and winding; I will search high and low without cease.” — Qu Yuan, *Li Sao*
 
-*(The road ahead is long and winding; I will search high and low without cease.)* These words have always reminded me to stay curious and persistent on the journey of research, and I hope they inspire you as well.
+These words have always reminded me to stay curious and persistent on the journey of research, and I hope they inspire you as well.
 
 </div>
