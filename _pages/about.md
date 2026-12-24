@@ -18,11 +18,11 @@ I am currently a research intern at ByteDance's Dreamina Seedance Team, working 
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 **[SysLoopBench](https://openreview.net/pdf?id=IqTzoj7ueZ)** and **[AlphaDiana](https://alphadiana.org/)** were accepted to **ICLR 2027**. See you in San Francisco!
+- *2026.12*: &nbsp;🎉 **[SysLoopBench](https://openreview.net/pdf?id=IqTzoj7ueZ)** and **[AlphaDiana](https://alphadiana.org/)** were accepted to **ICLR 2027**. See you in San Francisco!
 - *2026.11*: &nbsp;We introduced **[AlphaHebe](https://alphahebe.org/)**, a system for agent improvement.
-- *2026.05*: &nbsp;🎉🎉 Attending VALSE 2026 (May 8–10). Feel free to reach out if you'd like to meet!
+- *2026.05*: &nbsp;🎉 Attending VALSE 2026 (May 8–10). Feel free to reach out if you'd like to meet!
 - *2026.04*: &nbsp;We introduced **[AlphaDiana](https://alphadiana.org/)**, a system for evaluating reasoning agents.
-- *2025.12*: &nbsp;🎉🎉 One paper has been accepted by **IEEE Transactions on Information Forensics and Security**!
+- *2025.12*: &nbsp;🎉 One paper has been accepted by **IEEE Transactions on Information Forensics and Security**!
 - *2025.10*: &nbsp;We introduced **[AlphaApollo](https://alphaapollo.org/)**, a system for deep agentic reasoning.
 
 
