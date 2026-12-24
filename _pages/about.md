@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Master's student in Cyberspace Security at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) (SJTU). My research interests lie in **Agentic Systems & LLM Reasoning**, with a focus on tool-augmented LLMs, reinforcement learning for mathematical reasoning, and self-evolving memory mechanisms.
+Hi there! I am a Master's student in Cyberspace Security at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) (SJTU). My research interests lie in **Agentic Systems & LLM Reasoning**, with a focus on tool-augmented LLMs, reinforcement learning for mathematical reasoning, and self-evolving memory mechanisms.
 
 I am currently a research intern at ByteDance's Dreamina Seedance Team, working with [Wangchunshu Zhou](https://michaelzhouwang.github.io/). Previously, I was a research assistant in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/). Before SJTU, I received my B.E. degree from [Xidian University](https://en.xidian.edu.cn/), where I worked closely with [Prof. Xiangyu Wang](https://web.xidian.edu.cn/wangxiangyu/).
 
